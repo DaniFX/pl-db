@@ -1,8 +1,8 @@
 package firestore
 
 import (
-	"github.com/danifx/pl-db/repository"
-	ssgdb "github.com/ssg/ssg-db/client/firestore"
+	"github.com/DaniFX/pl-db/repository"
+	ssgdb "github.com/DaniFX/ssg-db/client/firestore"
 )
 
 type Client struct {

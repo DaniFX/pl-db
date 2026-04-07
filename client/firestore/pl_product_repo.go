@@ -5,8 +5,8 @@ import (
 	"time"
 
 	"cloud.google.com/go/firestore"
-	"github.com/danifx/pl-db/models"
-	"github.com/danifx/pl-db/repository"
+	"github.com/DaniFX/pl-db/models"
+	"github.com/DaniFX/pl-db/repository"
 )
 
 type PLProductRepository struct {

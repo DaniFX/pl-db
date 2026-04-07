@@ -3,7 +3,7 @@ package repository
 import (
 	"context"
 
-	"github.com/danifx/pl-db/models"
+	"github.com/DaniFX/pl-db/models"
 )
 
 type PLProductRepository interface {
